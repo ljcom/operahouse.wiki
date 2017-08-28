@@ -59,6 +59,64 @@ Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1; (proposal)
 * Hanya untuk colType=32
 
 ## Module Info Settings
+### CAPABILITY
+* Allow<event>: Capability module melakukan kegiatan tertentu seperti: Access, Add, Edit, Delete.
+### BUTTON (proposal)
+* Button_<event>_before: fungsi javascript tambahan yang dijalankan sebelum default.
+* Button_<event>_after: fungsi javascript tambahan yang dijalankan sebelum default.
+* Button_<event>_custom: fungsi javascript menggantikan yang dijalankan rutin.
+* Button_<event>_caption: caption untuk button
+### SCRIPT
+* Script_<event>: script procedure seperti save_update_before, save_update_after, save_custom, delete_before
+* Script: script untuk membuat module menjadi procedure (type 8) 
+### VIEW
+* View_<code>: script untuk membuat view yang related dengan module terkait.
+* View: script untuk membuat module menjadi view (type: 1, 3, 4, 7)
+### INDEX
+* Index_<something>
+* Unique_<something>
+### DOCUMENT NUMBERING
+* Isi di InfoKey: DocNo, DocRefNo atau DocId
+* Pastikan di column sudah diset PrimaryCol untuk 2, 3 atau 5
+* Format: 
+1. Year: {yyyy}, {yy}
+2. Month: {mm} atau {m} (alfabet) ABC DEF GHI JKL
+3. Day: {dd} atau {d} (alfabet) ABCDEFGHIJKLMNOPQRSTUVWXYZabcde
+4. Annual Sequence Number: {ccccc}, {cccc}, {ccc} 
+5. Monthly Sequence Number: {nnnnn}, {nnnn}, {nnn} 
+6. Daily Sequence Number: {xxxxx}, {xxxx}, {xxx} 
+* Contoh: 
+1. WA{yy}{m}{nnnn}  WA17H0001
+2. WA/{yy}/{ccccc} WA/17/00001
+3. WA.{yy}{m}{d}-{xxx}  WA.17HN-001
+### CHILDKEY dan PARENTKEY
+* ChildKey diisi dengan nama Colkey yang diinginkan. Jika tidak diisi, maka akan diambil dengan parentDocGUID
+* ParentKey diisi dengan Colkey parent table yang diinginkan. Jika tidak diisi, maka akan diambil dengan docGUID (proposal)
+### ORDERFIELD
+* Fungsi mengurutkan list di browse. Jika tidak diisi maka browse list akan diurutkan berdasarkan updatedDate DESC
+* Infokey: orderField
+* infovalue isi nama colkey. Jika lebih dari satu gunakan , jika mau descending gunakan DESC
+* Contoh:
+moduleid DESC, moduleName
+### BROWSEMODE
+* 1 – Detail Info
+* 2 – Cascade: Detail Module PERTAMA akan ditampilkan (Read Only) (proposal)
+* 3 – Edit: Mode Edit di browse, termasuk anak modulenya. (proposal)
+### OLDPRIMARY
+* Old Primary key dari versi 3.0 
+* Berfungsi untuk membantu sp custom agar bisa ter save.
+* Saat save, docGUID tersave, oldPrimary juga tersave.
+### REPORT
+Untuk Report setting yang harus dibuat adalah:
+* Allow PDF = 1 (jika mau ada button untuk tampilkan PDF)
+* Allow XLS = 1 (jika mau ada button untuk tampilkan XLS)
+* Allow CSV = 1 (jika mau ada button untuk tampilkan CSV) (proposal)
+* QueryTypeFlag = (hapus) 
+* ReportName = <nama DPLX, tanpa extension>
+* XLSTitleName = <nama xls>.xls
+* QuerySQL = <nama sp> Jika menggunakan custom script, silahkan ikuti petunjuk SETTING MODLINFO bagian SCRIPT.
+* DPLX File: pastikan semua sp yang dibuat ada di dalam sp custom di dalam MODLINFO
+* DPLX_<variable>: berisi xml dari DPLX. Engine akan meload isi field ini secara langsung tanpa harus meload dari file. (proposal)
 
 ## Table Relationship Settings
 
