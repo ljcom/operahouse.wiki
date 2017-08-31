@@ -1,10 +1,10 @@
 HOME
 GETTING START
-* [Create Database](./database)
-* [Create Menu](./menu)
-* [Create Module](./module)
-* [Create Dashboard](./dashboard)
-* [Create Report](./report)
-* [Create Theme](./theme)
+* [Create Database](./create-database)
+* [Create Menu](./create-menu)
+* [Create Module](./create-module)
+* [Create Dashboard](./create-dashboard)
+* [Create Report](./create-report)
+* [Create Theme](./create-theme)
 
 
