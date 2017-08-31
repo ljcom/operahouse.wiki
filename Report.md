@@ -1,4 +1,3 @@
-# REPORT
 ## SETTING MODL
 * Report dapat dibuat dengan settingmode=5
 * Themepage pilih untuk keperluan report
