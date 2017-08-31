@@ -1,11 +1,10 @@
 HOME
 GETTING START
 * [Create Database](./database)
-* [Create Database] ()
-* Create Menu
-* Create Module
-* Setting Column dan 
+* [Create Menu](./menu)
+* [Create Module] (./module)
+* [Create Dashboard] (./dashboard)
+* [Create Report] (./report)
+* [Create Theme] (./theme)
 
-TECHNICAL
-* DATABASE
-* TABLE 
+
