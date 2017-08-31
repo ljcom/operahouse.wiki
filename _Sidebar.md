@@ -6,21 +6,24 @@
 ### DATABASE SETTINGS
 * [Add User](./add-user)
 * [Choose Your Theme](./choose-your-theme)
-* [Setting WorkFlow](./create-workflow)
+* [Setting Mail Profile](./setting-mail-profile)
+* [Setting Menu](./setting-menu)
 
 MODULE CONFIGURATION
 * [Create Module](./create-module)
-* [Setting Menu](./setting-menu)
-
+* [Add Columns](./add-columns)
+* [Add Workflow](./add-workflow)
+* [Add Notification](./add-notification)
 
 REPORT CONFIGURATION 
 * [Create Report](./create-report)
+* [Add Parameters](./add-parameters)
 * [Create Import/Export](./create-import-export)
 
 CUSTOMIZATION
 * [Create Widget](./create-widget)
-* [Create Theme](./create-theme)
-* [Create Mobile App](./create-mobile-app)
+* [Add Views](./add-views)
+* [Add Scripting](./add-scripting)
 
 ### API
 * [Theme API](./theme-API)
@@ -28,3 +31,4 @@ CUSTOMIZATION
 
 ### PACKAGE DEVELOPMENT
 * [Create Your Own Package](./create-your-own-package)
+* [Create Theme](./create-theme)
