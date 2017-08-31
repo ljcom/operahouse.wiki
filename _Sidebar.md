@@ -7,4 +7,7 @@
 * [Create Report](./create-report)
 * [Create Theme](./create-theme)
 
+### API
+* [Theme API](./theme-API)
+* [Sync API](./sync-API)
 
