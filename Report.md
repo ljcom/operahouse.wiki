@@ -2,8 +2,6 @@
 * Report dapat dibuat dengan settingmode=5
 * Themepage pilih untuk keperluan report
 * Module group diarahkan sesuai kebutuhan
-## SETTING MENU
-* Menu dibuat sesuai dengan kebutuhan
 ## SETTING MODLCOLM
 * Column dibuat untuk parameter report
 * Nama Colkey sesuai dengan format yang ditentukan
@@ -29,3 +27,6 @@ Contoh:
 Nama Report: yoRPT1, 
 QuerySQL yoRPT1_header. 
 Script dibuat dengan nama script_header
+
+## SETTING MENU
+* Menu dibuat sesuai dengan kebutuhan
