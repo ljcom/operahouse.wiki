@@ -36,4 +36,4 @@
 3. fieldNo harus berbeda. FieldNo=1 adalah yang akan tampil secara default.
 # SETTING MODLINFO
 * widget procedure dapat dibuat di dalam procedure menggunakan script_<pilihan_nama>
-* Buat harus menggunakan parameter create procedure doc.<namamodl>_<pilihan_nama> @hostGUID uniqueidentifier, @sqlfilter nvarchar(max)
+* Buat harus menggunakan parameter `create procedure doc.<namamodl>_<pilihan_nama> @hostGUID uniqueidentifier, @sqlfilter nvarchar(max)`
