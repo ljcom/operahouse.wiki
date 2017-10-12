@@ -13,14 +13,19 @@
 * Coltype sama dengan sengan setting lainnya
 ## SETTING MODLINFO
 * QueryTypeFlag = isReport (to be deleted)
+
 * PDF
 1. allowPDF=1 jika mau dipakai untuk menampilkan PDF
 2. ReportName diisi dengan nama DPLX (tanpa extension .dplx)
+
 * XLS
 1. allowXLS=1 jika mau dipakai untuk menampilkan XLS
 2. XLSTitleName diisi dengan nama report yang dihasilkan
+3. Sheet_<namaQuerySQL> diisi lokasi dari QuerySQL_# (proposal)
+4. Cell_<namaQuerySQL> diisi starting lokasi dari QuerySQL_# (proposal)
+
 * Scripting
-1. QuerySQL diisi dengan stored procedure yang akan menghasilkan report
+1. QuerySQL_<namaQuerySQL> diisi dengan stored procedure yang akan menghasilkan report
 2. Script_<namaQuerySQL> dipakai untuk membuat sp querySQL
 
 Contoh: 
