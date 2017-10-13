@@ -21,8 +21,9 @@
 * XLS
 1. allowXLS=1 jika mau dipakai untuk menampilkan XLS
 2. XLSTitleName diisi dengan nama report yang dihasilkan
-3. Sheet_<namaQuerySQL> diisi lokasi dari QuerySQL_# (proposal)
-4. Cell_<namaQuerySQL> diisi starting lokasi dari QuerySQL_# (proposal)
+3. PreloadXLS diisi jika ada template xls yang akan dipergunakan (proposal)
+3. Sheet_<namaQuerySQL> diisi lokasi dari QuerySQL_<namaQuerySQL> (proposal)
+4. Cell_<namaQuerySQL> diisi starting lokasi dari QuerySQL_<namaQuerySQL> (proposal)
 
 * Scripting
 1. QuerySQL_<namaQuerySQL> diisi dengan stored procedure yang akan menghasilkan report
