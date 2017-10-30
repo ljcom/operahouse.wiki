@@ -20,7 +20,7 @@
 * Untuk sebagai Autosuggest Box (Parameter): colType=32, ComboTable=par(nama par)
 * Untuk sebagai Autosuggest Box (Document): colType=32, ComboTable=doc(nama doc), ComboFieldKey=primaryKey Field (jika kosong ambil dari docGUID), ComboFieldId=field Id, ComboFieldName=field name
 * Isi ComboTable:
-1. Par(code) = akan tampilkan isi parameter, comboFieldKey: <kosong>, comboFieldId: <kosong>, comboFieldDesc: <kosong>
+1. Par(code) = akan tampilkan isi parameter, comboFieldKey: <kosong>, comboFieldId: <kosong>, comboFieldDesc: <kosong> atau pilih salah satu dari ParameterValue, ParameterDescription, ParameterValueGUID
 2. Active(code, ‘search text’): akan tampilkan seluruh isi document ACTIVE saja
 3. Released(code, ‘search text’): akan tampilkan seluruh isi document RELEASED saja
 4. [code] = akan tampilkan seluruh isi document ACTIVE/RELEASED saja.
