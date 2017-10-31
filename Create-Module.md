@@ -9,6 +9,7 @@
 * Untuk boleh diedit di form: isEditable=1
 * Untuk menandakan harus di isi (mandatory)=isNullable=0
 * Urutan Tampilan di form: pageNo, sectionNo, columnNo, rowNo, fieldNo
+* PrimaryCol: 2: docDate, 3: docNo, 4: docRefNo, 5: ID, 6: Description
 ### TEXTBOX
 * Untuk Sebagai Textbox: colType=11
 ### PASSWORD
@@ -77,7 +78,7 @@ Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1; (proposal)
 * Unique_<something>
 ### DOCUMENT NUMBERING
 * Isi di InfoKey: DocNo, DocRefNo atau DocId
-* Pastikan di column sudah diset PrimaryCol untuk 2, 3 atau 5
+* Pastikan di column sudah diset PrimaryCol untuk 3, 4 atau 5
 * Format: 
 1. Year: {yyyy}, {yy}
 2. Month: {mm} atau {m} (alfabet) ABC DEF GHI JKL
