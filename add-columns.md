@@ -55,3 +55,7 @@ Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1; (proposal)
 * ComboFilter: 1
 * Maka di Browse akan tampil combo untuk menfilter pilihan.
 * Hanya untuk colType=32
+
+### isParentKey
+* Sudah tidak dipakai!
+* Silahkan lihat childKey dan parentKey di modlinfo
