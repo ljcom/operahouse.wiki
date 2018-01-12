@@ -4,3 +4,7 @@ Setting in ACCTDBSE:
 * isMaster: 1 (for EF_MAIN), 0 for children databases
 * Version: 3.0
 * MigrateDB: (destination-database)_v4
+
+NEXT STEP:
+* exec core.createdb @accountid, @ismigrate=1
+* exec core.migratedata @accountid
