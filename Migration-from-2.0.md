@@ -6,5 +6,5 @@ Setting in ACCTDBSE:
 * MigrateDB: (destination-database)_v4
 
 NEXT STEP:
-* exec core.createdb @accountid, @ismigrate=1
+* exec core.createdb @accountid, @ismigrate=1 or
 * exec core.migratedata @accountid
