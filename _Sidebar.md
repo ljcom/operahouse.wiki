@@ -26,9 +26,9 @@ CUSTOMIZATION
 * [Add Scripting](./add-scripting)
 
 MIGRATION
-* [Migration from 3.0] From v3.0
-* [Migration from 2.1] From v2.1
-* [Migration from 2.0] From v2.0
+* [From v3.0](./from-3-0)
+* [From v2.1](./from-2-1)
+* [From v2.0](./from-2-0)
 
 ### API
 * [Theme API](./theme-API)
