@@ -44,9 +44,9 @@
 * Contoh:
 moduleid DESC, moduleName
 ### BROWSEMODE
-* 1 – Detail Info
-* 2 – Cascade: Detail Module PERTAMA akan ditampilkan (Read Only) (proposal)
-* 3 – Edit: Mode Edit di browse, termasuk anak modulenya. (proposal)
+* detail – Detail Info
+* inline: Inline Edit di browse
+* cascade: Detail Module PERTAMA akan ditampilkan (Read Only) (proposal)
 ### OLDPRIMARY
 * Old Primary key dari versi 3.0 
 * Berfungsi untuk membantu sp custom agar bisa ter save.
