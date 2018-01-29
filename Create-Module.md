@@ -62,6 +62,14 @@ Untuk Report setting yang harus dibuat adalah:
 * QuerySQL = <nama sp> Jika menggunakan custom script, silahkan ikuti petunjuk SETTING MODLINFO bagian SCRIPT.
 * DPLX File: pastikan semua sp yang dibuat ada di dalam sp custom di dalam MODLINFO
 * DPLX_<variable>: berisi xml dari DPLX. Engine akan meload isi field ini secara langsung tanpa harus meload dari file. (proposal)
+### PARTITION
+* Partition digunakan khususnya untuk data yang besar dalam satu table sehingga data yang besar dapat terbagi dan lebih ringan. Dapat digunakan untuk melakukan archieving ataupun pembagian category sesuai disain yang dibutuhkan.  
+* infokey: partition_<code>
+* infovalue: kondisi pemisahan
+* Contoh: Infokey: partition_lastyear, infovalue: year(docdate)<year(getdate()), hasilnya: akan dibuatkan table dengan format [table]_lastyear yang difilter sesuai infovalue di atas.
+* Pembuatan Partition dilakukan secara manual dengan menggunakan `exec gen.createpartition [code]`
+* Scheduling dilakukan manual dengan menjalankan `exec gen.switchpartition`
+
 
 ## Table Relationship Settings
 
