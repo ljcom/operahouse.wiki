@@ -12,7 +12,7 @@
 ### PASSWORD
 * Untuk Sebagai Password: colType=12, passwordChar=* (default)
 ### URL ADDRESS
-* Untuk Sebagai Alaamt URL: colType=13 
+* Untuk Sebagai Alamat URL: colType=13 
 
 ### CHECKBOX
 * Untuk Sebagai Checkbox: colType=31
