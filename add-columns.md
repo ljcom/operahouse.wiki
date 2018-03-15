@@ -6,9 +6,9 @@
 * Untuk boleh diedit di form: isEditable=1
 * Untuk menandakan harus di isi (mandatory)=isNullable=0
 * Urutan Tampilan di form: pageNo, sectionNo, columnNo, rowNo, fieldNo
-* PrimaryCol: 2: docDate, 3: docNo, 4: docRefNo, 5: ID, 6: Description
+* PrimaryCol menunjukkan fungsi khusus field tertentu. 1: PrimaryKey, 2: docDate, 3: docNo, 4: docRefNo, 5: ID, 6: Description
 * ColAlign berfungsi sebagai text alignment. 0=left, 1=center, 2=right
-* ColDigit adalah jumlah digit yang tampil untuk data numeric
+* ColDigit adalah jumlah digit yang tampil untuk data numeric. Contoh 1=0.0, 2=0.00, 4=0.0000
 ### TEXTBOX
 * Untuk Sebagai Textbox: colType=11
 ### PASSWORD
