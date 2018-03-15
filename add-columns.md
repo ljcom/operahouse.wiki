@@ -7,6 +7,8 @@
 * Untuk menandakan harus di isi (mandatory)=isNullable=0
 * Urutan Tampilan di form: pageNo, sectionNo, columnNo, rowNo, fieldNo
 * PrimaryCol: 2: docDate, 3: docNo, 4: docRefNo, 5: ID, 6: Description
+* ColAlign berfungsi sebagai text alignment. 0=left, 1=center, 2=right
+* ColDigit adalah jumlah digit yang tampil untuk data numeric
 ### TEXTBOX
 * Untuk Sebagai Textbox: colType=11
 ### PASSWORD
