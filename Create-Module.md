@@ -6,7 +6,7 @@
 ## Module Info Settings
 ### CAPABILITY
 * Allow<event>: Capability module melakukan kegiatan tertentu seperti: Access, Add, Edit, Delete.
-### BUTTON
+### BUTTONS
 * JSON Format: [{url:value1, caption:value2, icon:value3, ...}, {}]
 * url: location, gunakan %FIELD% untuk menggunakan field tertentu sebagai bagian dari alamat
 * caption: caption and text tip
