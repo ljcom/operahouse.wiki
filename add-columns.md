@@ -22,6 +22,7 @@
 * Untuk sebagai Autosuggest Box (Table): colType=32, ComboTable=nama table, ComboFieldKey=primaryKey Field, ComboFieldId=field Id, ComboFieldName=field name
 * Untuk sebagai Autosuggest Box (Parameter): colType=32, ComboTable=par(nama par)
 * Untuk sebagai Autosuggest Box (Document): colType=32, ComboTable=doc(nama doc), ComboFieldKey=primaryKey Field (jika kosong ambil dari docGUID), ComboFieldId=field Id, ComboFieldName=field name
+* Special shortcode untuk ComboFieldId dan ComboFieldName: #combotable# untuk penggunaan fungsi tertentu. Misalnya: convert(nvarchar, #combotable#.tgllahir, 106) 
 * Isi ComboTable:
 1. Par(code) = akan tampilkan isi parameter, comboFieldKey: <kosong>, comboFieldId: <kosong>, comboFieldDesc: <kosong> atau pilih salah satu dari ParameterValue, ParameterDescription, ParameterValueGUID
 2. Active(code, ‘search text’): akan tampilkan seluruh isi document ACTIVE saja
@@ -29,6 +30,8 @@
 4. [code] = akan tampilkan seluruh isi document ACTIVE/RELEASED saja.
 5. View(code)=akan jalankan view dengan format <parentCode>_<code>
 6. Script(script)=akan jalankan script dengan yang ada di dalam kurung (proposal)
+* ComboWhereField1 dan ComboWhereField2 berfungsi untuk menfilter query dengan kondisi tertentu Dengan bentuk kombinasi AND
+* ComboWhereField1Mandatory=0 dan ComboWhereField1Mandatory=0 akan membuat kondisi bersifat optional jika NULL atau kosong
 ### TOKENBOX
 * Untuk sebagai Token Box (table): colType=33, ComboTable=nama table, ComboFieldKey=primaryKey Field, ComboFieldId=field Id, ComboFieldName=field name
 * Untuk sebagai Autosuggest Box (Document): colType=33, ComboTable=doc(nama doc), ComboFieldKey=primaryKey Field (jika kosong ambil dari docGUID), ComboFieldId=field Id, ComboFieldName=field name
