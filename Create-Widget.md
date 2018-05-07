@@ -20,10 +20,10 @@
 # SETTING MODLCOLM
 * Widget di dalam dashboard dimasukkan sebagai columns
 # SETTING MODLCOLMINFO
-* Widget membutuhkan: isWidget=1, widgetType=(lihat tipenya), widgetNo sebagai urutan
+* Widget membutuhkan: isWidget=1, widgetType=(lihat tipenya, case sensitive), widgetNo sebagai urutan
 * widgetType ada beberapa jenis:
-1. smallbox: Small Box (menampilkan 1 angka saat ini)
-2. graphtab: Graph Tab (menampilkan graph, dapat ditumpuk dalam beberapa tab) (proposal)
+1. smallBox: Small Box (menampilkan 1 angka saat ini)
+2. graphTab: Graph Tab (menampilkan graph, dapat ditumpuk dalam beberapa tab) (proposal)
 3. graphFrame: Graph Frame (menampilkan satu graph utama dan dua-tiga graph pendukung) (proposal)
 4. chatBox: Chat Box (proposal)
 5. todoBox: To Do Box (proposal)
