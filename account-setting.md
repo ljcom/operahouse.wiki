@@ -25,3 +25,9 @@
 * Secret yang diperlukan untuk mengakses Google Map
 ### ceTE Secret (proposal)
 * Secret yang diperlukan untuk mengakses ceTe Dynamic PDF
+### ed
+* encrypted Private Key
+### Q
+* Public Key
+### A
+* Public Address
