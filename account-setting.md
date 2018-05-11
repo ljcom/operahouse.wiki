@@ -23,4 +23,5 @@
 * Secret yang diperlukan untuk mengakses Google Captcha
 ### SecretGoogleMap (proposal)
 * Secret yang diperlukan untuk mengakses Google Map
-
+### ceTE Secret (proposal)
+* Secret yang diperlukan untuk mengakses ceTe Dynamic PDF
