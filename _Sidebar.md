@@ -2,6 +2,7 @@
 ### GETTING START
 * [Create Account](./create-account)
 * [Choose Your Package](./choose-your-package)
+* [Account Setting](./account-setting)
 
 ### DATABASE SETTINGS
 * [Add User](./add-user)
