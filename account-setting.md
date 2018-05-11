@@ -17,7 +17,7 @@
 * Daftar alamat untuk mengakses software ini
 ### WhiteAddress
 * Daftar alamat website yang tidak memerlukan Google Captcha
-### PasswordLevel
+### PasswordLevel (proposal)
 * Level Password yang diharapkan (0-100)
 ### SecretGoogleCaptcha (proposal)
 * Secret yang diperlukan untuk mengakses Google Captcha
