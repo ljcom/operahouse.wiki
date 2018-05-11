@@ -1,15 +1,15 @@
 # Account Setting
 ## acctinfo
 
-###ProductName
+### ProductName
 * Nama Software
-###CompanyName
+### CompanyName
 * Data Perusahaan Anda
-###frontPage
+### FrontPage
 * Halaman yang akan diakses pertama kali
-###signinPage
+### SigninPage
 * Halaman yang akan diakses jika membutuhkan otentikasi
-###themeCode
+### ThemeCode
 * Tema Tampilan
 ### ODBC
 * Koneksi ke SQL Server
@@ -19,8 +19,8 @@
 * Daftar alamat website yang tidak memerlukan Google Captcha
 ### PasswordLevel
 * Level Password yang diharapkan (0-100)
-### secretGoogleCaptcha (proposal)
+### SecretGoogleCaptcha (proposal)
 * Secret yang diperlukan untuk mengakses Google Captcha
-### secretGoogleMap (proposal)
+### SecretGoogleMap (proposal)
 * Secret yang diperlukan untuk mengakses Google Map
 
