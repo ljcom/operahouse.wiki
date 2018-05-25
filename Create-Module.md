@@ -9,12 +9,11 @@
 ### BUTTONS
 * JSON Format: [{url:value1, caption:value2, icon:value3, ...}, {}]
 * url: location, gunakan %FIELD% untuk menggunakan field tertentu sebagai bagian dari alamat
+* onclick: function, gunakan %FIELD% untuk menggunakan field tertentu sebagai bagian dari alamat
 * caption: caption and text tip
 * state: this button appear only in selected state. Leave it blank for all states. Example: '400,500'
 * icon: fa-{icon}
-* before_function: js script (proposal)
-* after_function: js script (proposal)
-* custom_function: js script (proposal)
+
 ### SCRIPT
 * Script_<event>: script procedure seperti save_update_before, save_update_after, save_custom, delete_before
 * Script: script untuk membuat module menjadi procedure (type 8) 
