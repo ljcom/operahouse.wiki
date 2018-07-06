@@ -39,7 +39,7 @@
 3. WA.{yy}{m}{d}-{xxx}  WA.17HN-001
 ### CHILDKEY dan PARENTKEY
 * ChildKey diisi dengan nama Colkey yang diinginkan. Jika tidak diisi, maka akan diambil dengan parentDocGUID
-* ParentKey diisi dengan Colkey parent table yang diinginkan. Jika tidak diisi, maka akan diambil dengan docGUID (proposal)
+* ParentKey diisi dengan Colkey parent table yang diinginkan. Jika tidak diisi, maka akan diambil dengan docGUID
 ### ORDERFIELD
 * Fungsi mengurutkan list di browse. Jika tidak diisi maka browse list akan diurutkan berdasarkan updatedDate DESC
 * Infokey: orderField
