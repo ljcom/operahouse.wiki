@@ -32,6 +32,9 @@ MIGRATION
 * [From v2.1](./Migration-from-2.1)
 * [From v2.0](./Migration-from-2.0)
 
+TOOLS
+* How to create all transactions(./create-all-transaction)
+
 ### API
 * [Theme API](./theme-API)
 * [Sync API](./sync-API)
