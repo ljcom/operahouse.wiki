@@ -33,7 +33,7 @@ MIGRATION
 * [From v2.0](./Migration-from-2.0)
 
 TOOLS
-* How to create all transactions(./create-all-transaction)
+* [How to create all transactions](./create-all-transaction)
 
 ### API
 * [Theme API](./theme-API)
