@@ -16,6 +16,7 @@
 * caption: caption and text tip
 * state: this button appear only in selected state. Leave it blank for all states. Example: '400,500'
 * icon: fa-{icon}
+* NOTE! Jika menggunakan icon yang sama dengan default button, maka default button akan di-overwrite dengan button custom.
 
 ### SCRIPT
 * Script_<event>: script procedure seperti save_update_before, save_update_after, save_custom, delete_before
