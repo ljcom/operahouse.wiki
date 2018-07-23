@@ -5,10 +5,13 @@
 
 ## Module Info Settings
 ### CAPABILITY
-* Allow<event>: Capability module melakukan kegiatan tertentu seperti: Access, Add, Edit, Delete.
+* Allow<event>: Capability module melakukan kegiatan tertentu seperti: Access, Add, Edit, Delete. 
+* Value untuk transaksi: 1 (requestor only), 3 (requestor dan approver), 4 (requestor, approver dan viewer) (proposal)
+
 ### BUTTONS
 * JSON Format: [{url:value1, caption:value2, icon:value3, ...}, {}]
 * url: location, gunakan %FIELD% untuk menggunakan field tertentu sebagai bagian dari alamat
+* %FIELD% special: %guid% dan %moduleid%
 * onclick: function, gunakan %FIELD% untuk menggunakan field tertentu sebagai bagian dari alamat
 * caption: caption and text tip
 * state: this button appear only in selected state. Leave it blank for all states. Example: '400,500'
