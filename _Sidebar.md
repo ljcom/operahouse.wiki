@@ -21,18 +21,16 @@ REPORT CONFIGURATION
 * [Add Parameters](./add-parameters)
 * [Create Import/Export](./create-import-export)
 
-CUSTOMIZATION
-* [Create Widget](./create-widget)
-* [Add Views](./add-views)
-* [Add Scripting](./add-scripting)
-
 MIGRATION
 * [Copy Existing Account](./Copy-Existing-Account)
 * [From v3.0](./Migration-from-3.0)
 * [From v2.1](./Migration-from-2.1)
 * [From v2.0](./Migration-from-2.0)
 
-TOOLS
+CUSTOMIZATION
+* [Create Widget](./create-widget)
+* [Add Views](./add-views)
+* [Add Scripting](./add-scripting)
 * [How to create all transactions](./create-all-transaction)
 
 ### API
