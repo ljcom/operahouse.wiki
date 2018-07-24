@@ -16,6 +16,7 @@
 * caption: caption and text tip
 * state: this button appear only in selected state. Leave it blank for all states. Example: '400,500'
 * icon: fa-{icon}
+* updateOnly, value:1 = icon akan men-overwrite button default yang ada. 
 * NOTE! Jika menggunakan icon yang sama dengan default button, maka default button akan di-overwrite dengan button custom.
 
 ### SCRIPT
