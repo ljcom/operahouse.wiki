@@ -12,6 +12,11 @@ You can create your custom stored procedure before/following the event like savi
 * format: @hostGUID uniqueidentifier, @GUID uniqueidentifier, @parentKey uniqueidentifier, [all editable fields], @preview int
 * Fields: should be optional. Example: @itemName nvarchar(max)=null
 * @preview should bigger than 0. For @preview=1, will be used one after display completed. @preview>1, will be used in selected fields.
+* Result: result should be generated in xml format. Example:
+`<message>`
+`  <ContentDate>1/1/2000</ContentDate>`
+`  <ContentUpload display="hide" />`
+`</message>`
  
 ## doc.[code]_delete_before
 ## doc.[code]_delete_after
