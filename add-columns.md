@@ -13,8 +13,12 @@
 * Untuk Sebagai Textbox: colType=11
 ### PASSWORD
 * Untuk Sebagai Password: colType=12, passwordChar=* (default)
-### URL ADDRESS
+### URL ADDRESS (proposal)
 * Untuk Sebagai Alamat URL: colType=13 
+### TEXT AREA (proposal)
+* Untuk Sebagai Alamat URL: colType=14 
+### TEXT EDITOR (proposal)
+* Untuk Sebagai Alamat URL: colType=15 
 
 ### CHECKBOX
 * Untuk Sebagai Checkbox: colType=31
