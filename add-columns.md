@@ -17,6 +17,7 @@
 * Untuk Sebagai Alamat URL: colType=13 
 ### TEXT EDITOR
 * Untuk Sebagai Alamat URL: colType=14 
+* EditorSkin: default=(blank), 'CKEditor'
 
 ### CHECKBOX
 * Untuk Sebagai Checkbox: colType=31
