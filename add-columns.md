@@ -24,6 +24,7 @@
 ### AUTOSUGGEST
 * Untuk sebagai Autosuggest Box (Table): colType=32, ComboTable=nama table, ComboFieldKey=primaryKey Field, ComboFieldId=field Id, ComboFieldName=field name
 * Untuk sebagai Autosuggest Box (Parameter): colType=32, ComboTable=par(nama par)
+* Untuk sebagai Autosuggest Box (Core): colType=32, ComboTable=core(nama core)
 * Untuk sebagai Autosuggest Box (Document): colType=32, ComboTable=doc(nama doc), ComboFieldKey=primaryKey Field (jika kosong ambil dari docGUID), ComboFieldId=field Id, ComboFieldName=field name
 * Special shortcode untuk ComboFieldId dan ComboFieldName: #combotable# untuk penggunaan fungsi tertentu. Misalnya: convert(nvarchar, #combotable#.tgllahir, 106) 
 * Isi ComboTable:
