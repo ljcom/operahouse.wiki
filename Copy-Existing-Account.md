@@ -14,8 +14,14 @@
 * `exec [core].[addModule_v4_copy] '<account>', '<datadb>', '<sourcedb>', <delete_data_or_not>`. 
 * Example: `exec [core].[addModule_v4_copy] 'pcmegy', 'pcmegy_data', 'pcm_data', 0`
 
-# Migrate data from older version
-### Setting in ACCTDBSE:
-* MigrateDB: (source-database)_data and (source-database)_v4
-* exec core.createdb @accountid
+## Migration from 3.0
+Setting in ACCTDBSE:
+* Database Name: Your mdf file
+* Server Name: Location of your server, black for the same server
+* isMaster: 1 (for EF_MAIN), 0 for children databases
+* Version: 3.0
+* MigrateDB: (destination-database)_v4
 
+NEXT STEP:
+* `exec core.createdb @accountid, @ismigrate=1` or
+* `exec core.migratedata @accountid`
