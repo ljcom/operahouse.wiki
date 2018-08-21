@@ -21,13 +21,8 @@ REPORT CONFIGURATION
 * [Add Parameters](./add-parameters)
 * [Create Import/Export](./create-import-export)
 
-MIGRATION
-* [Copy Existing Account](./Copy-Existing-Account)
-* [From v3.0](./Migration-from-3.0)
-* [From v2.1](./Migration-from-2.1)
-* [From v2.0](./Migration-from-2.0)
-
-CUSTOMIZATION
+MIGRATION AND CUSTOMIZATION
+* Structure-Copy-and-Data-Migration
 * [Create Widget](./create-widget)
 * [Add Views](./add-views)
 * [Add Scripting](./add-scripting)
