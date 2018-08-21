@@ -22,7 +22,7 @@ REPORT CONFIGURATION
 * [Create Import/Export](./create-import-export)
 
 MIGRATION AND CUSTOMIZATION
-* Structure-Copy-and-Data-Migration
+* [Structure Copy and Data Migration] (./Structure-Copy-and-Data-Migration)
 * [Create Widget](./create-widget)
 * [Add Views](./add-views)
 * [Add Scripting](./add-scripting)
