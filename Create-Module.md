@@ -3,7 +3,7 @@
 * There are some setting mode of modules: core (0), master (1), transaction (4), report (5), blank (6), view (7)
 * For sub module, you have to add Parent Module
 * You have to choose database, theme page, module status.
-* For view, you have to add at MODLINFO, infokey=view, infovalue="select * from [your table]"
+* For view, you have to add at MODLINFO, infokey=view, infovalue="select * from [your table]". You can change the setting mode to 1 or 4, after the actual view created.
 * For setting mode 1 and 4, please make sure you choose database [db]_v4
 * For report, please refer to [Create Report](./create-report)
 
