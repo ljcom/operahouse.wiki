@@ -3,7 +3,7 @@
 * Create Module Approval
 * Setup Conditional Workflow
 
-## User Group Settings
+# User Group Settings
 * Choose user group name.
 * Select if all users included or excluded or selected user listed.
 * Select if all module group included or excluded or selected user listed.
