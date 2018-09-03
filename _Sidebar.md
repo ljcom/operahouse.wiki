@@ -23,7 +23,6 @@ REPORT CONFIGURATION
 MIGRATION AND CUSTOMIZATION
 * [Structure Copy and Data Migration](./structure-copy-and-data-migration)
 * [Create Widget](./create-widget)
-* [Add Views](./add-views)
 * [Add Scripting](./add-scripting)
 * [How to create all transactions](./create-all-transaction)
 
