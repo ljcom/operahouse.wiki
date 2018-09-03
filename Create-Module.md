@@ -5,6 +5,7 @@
 * You have to choose database, theme page, module status.
 * For view, you have to add at MODLINFO, infokey=view, infovalue="select * from [your table]"
 * For setting mode 1 and 4, please make sure you choose database [db]_v4
+* For report, please refer to [Create Report](./create-report)
 
 ## MODLINFO Settings
 ### CAPABILITY
