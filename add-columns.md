@@ -13,11 +13,13 @@
 * Untuk Sebagai Textbox: colType=11
 ### PASSWORD
 * Untuk Sebagai Password: colType=12, passwordChar=* (default)
-### URL ADDRESS
-* Untuk Sebagai Alamat URL: colType=13 
 ### TEXT EDITOR
-* Untuk Sebagai Alamat URL: colType=14 
-* EditorSkin: default=(blank), 'CKEditor'
+* colType=13 
+* EditorSkin: default=(blank)='CKEditor'
+### TEXT AREA
+* colType=14
+### URL ADDRESS
+* Untuk Sebagai Alamat URL: colType=15 
 
 ### CHECKBOX
 * Untuk Sebagai Checkbox: colType=31
