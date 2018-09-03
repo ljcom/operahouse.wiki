@@ -8,7 +8,7 @@
 * add mail profile at mail Table
 
 # Notification Setup
-* Go to to module, see at Mail
+* Go to to module, see at MODLMAIL
 * Add new action
 * Select which status will be applied
 * Setup Additional To, CC and BCC
