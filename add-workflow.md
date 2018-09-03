@@ -1,15 +1,15 @@
 # Workflow Steps
-* Create User Group
+* Create User Group at UGRP
 * Create Module Approval
 * Setup Conditional Workflow
 
-# User Group Settings
+# UGRP Settings
 * Choose user group name.
 * Select if all users included or excluded or selected user listed.
 * Select if all module group included or excluded or selected user listed.
 * Select if all module included or excluded or selected module listed. Add the capabilities: allow add, delete and etc.
 
-# Module Approval Settings
+# MODLAPPR Settings
 * Choose User Group. 
 * Set your level. 0 for requester, 100-199 for on approval level, 400-499 for released level.
 * Choose your upper level.
