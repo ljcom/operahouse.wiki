@@ -18,7 +18,6 @@ MODULE CONFIGURATION
 
 REPORT CONFIGURATION 
 * [Create Report](./create-report)
-* [Add Parameters](./add-parameters)
 * [Create Import/Export](./create-import-export)
 
 MIGRATION AND CUSTOMIZATION
