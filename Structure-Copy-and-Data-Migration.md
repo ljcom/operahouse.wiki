@@ -11,7 +11,7 @@
 
 # Update structure of one database to another
 * go to oph_core database
-* `exec [core].[addModule_v4_copy] '<account>', '<datadb>', '<sourcedb>', <delete_data_or_not>`. 
+* `exec [core].[addModule_v4_copy] '<account_to_be_updated>', '<datadb_to_be_updated>', '<sourcedb>', <delete_data_or_not>`. 
 * Example: `exec [core].[addModule_v4_copy] 'pcmegy', 'pcmegy_data', 'pcm_data', 0`
 
 # Migration
