@@ -8,6 +8,9 @@
 * For report, please refer to [Create Report](./create-report)
 
 ## MODLINFO Settings
+### FA
+* Icon for module. Example: fa-truck
+
 ### CAPABILITY
 * Allow<event>: Capability module melakukan kegiatan tertentu seperti: Access, Add, Edit, Delete. 
 * Value untuk transaksi: 1 (requestor only), 3 (requestor dan approver), 4 (requestor, approver dan viewer)
