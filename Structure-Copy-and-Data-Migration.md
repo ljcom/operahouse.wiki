@@ -11,8 +11,10 @@
 
 # Update structure of one database to another
 * go to oph_core database
-* `exec [core].[addModule_v4_copy] '<account_to_be_updated>', '<datadb_to_be_updated>', '<sourcedb>', <delete_data_or_not>`. 
-* Example: `exec [core].[addModule_v4_copy] 'pcmegy', 'pcmegy_data', 'pcm_data', 0`
+* set in acctinfo, infokey=copyFrom, infoValue=source_database
+* set in acctinfo, infokey=copyExclude, infoValue=tablelist (delimeter with *)
+* `exec [core].copyModule`
+
 
 # Migration
 ## Migration from 3.0
