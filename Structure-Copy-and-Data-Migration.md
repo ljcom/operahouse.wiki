@@ -13,7 +13,7 @@
 * go to oph_core database
 * set in acctinfo, infokey=copyFrom, infoValue=source_database
 * set in acctinfo, infokey=copyExclude, infoValue=tablelist (delimeter with *)
-* `exec [core].copyModule`
+* `exec [core].copyModule [account]`
 
 
 # Migration
