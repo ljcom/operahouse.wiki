@@ -66,6 +66,11 @@ moduleid DESC, moduleName
 * Old Primary key dari versi 3.0 
 * Berfungsi untuk membantu sp custom agar bisa ter save.
 * Saat save, docGUID tersave, oldPrimary juga tersave.
+
+### ISDISABLED
+* Value = 0 atau kosong, Module akan tampil di menu dan dapat digunakan
+* Value = 1, Module tidak akan tampil di menu dan tidak dapat digunakan
+
 ### REPORT
 Untuk Report setting yang harus dibuat adalah:
 * Allow PDF = 1 (jika mau ada button untuk tampilkan PDF)
