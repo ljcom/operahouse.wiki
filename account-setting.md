@@ -14,7 +14,7 @@
 ### ODBC
 * Koneksi ke SQL Server
 ### Address
-* Daftar alamat untuk mengakses software ini
+* Daftar alamat untuk mengakses software ini. Gunakan pattern {accountid} jika isi address ada yang sama dengan account. Contoh: localhost/{accountid}
 ### WhiteAddress
 * Daftar alamat website yang tidak memerlukan Google Captcha
 ### PasswordLevel (proposal)
