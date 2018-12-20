@@ -65,7 +65,7 @@ Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1;
 * Lihat section Dashboard
 ### LAYOUT
 * ColNumber: 1 left, 2 right (second column), 0 Full Page (seperate section)
-### BROWSEFILTER
+### COMBOFILTER
 * ComboFilter: 1
 * Maka di Browse akan tampil combo untuk menfilter pilihan.
 * Hanya untuk colType=32
