@@ -7,6 +7,11 @@
 * Buat baru, isi action yang terkait, pilih status yang terkait, buat Template Emailnya.
 
 # Custom Mail
-* Buat Mail Action dengan action = 'custom'
-* Buat sp_custom, tambahkan script: exec gen.mail_creator @hostGUID, @code, @GUID, @action
+* Buat Mail Action dengan action = 'EMAIL'
+* Untuk sp_custom, tambahkan script: exec gen.mail_creator @hostGUID, @code, @GUID, @action
 * Buat job, set jadwal pengiriman sesuai yang dibutuhkan
+
+# Tips
+* Pastikan ada parameter MACT, dan MLST
+* MACT: DELETE, EXECUTE, FORCE, REOPEN, SAVE, WIPE, EMAIL
+* MLST: 0, Draft;100, On Approval;300, Rejected;400, Released;500, Force;999, Deleted
