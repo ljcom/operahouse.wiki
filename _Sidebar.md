@@ -7,7 +7,7 @@
 ### DATABASE SETTINGS
 * [Add User](./add-user)
 * [Choose Your Theme](./choose-your-theme)
-* [Setting Mail](./setting-mail-profile)
+* [Setting Mail](./setting-mail)
 * [Setting Menu](./setting-menu)
 
 MODULE CONFIGURATION
