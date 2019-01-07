@@ -45,6 +45,7 @@
 4. Annual Sequence Number: {ccccc}, {cccc}, {ccc} 
 5. Monthly Sequence Number: {nnnnn}, {nnnn}, {nnn} 
 6. Daily Sequence Number: {xxxxx}, {xxxx}, {xxx} 
+7. Branch Code: server location: {b}, {bb}
 * Contoh: 
 1. WA{yy}{m}{nnnn}  WA17H0001
 2. WA/{yy}/{ccccc} WA/17/00001
