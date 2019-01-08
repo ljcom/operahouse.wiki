@@ -54,7 +54,7 @@
 * radioOptions=`<radioOptions><radioOption id=”radioNo” fieldName=”fieldname” caption=”caption”>` 
 * radioOptions=`<id>,<code>,<caption>,<readonly>;<id>,<code>,<caption>,<readonly>;`
 Readonly: default: 0
-Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1; 
+Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1
 * Notes: viewRowType diganti menjadi RadioNo
 * Notes: viewRowTypeOrder/radioType diganti menjadi RadioOrder harus sama dengan id di radioOptions 
 ### DATE
