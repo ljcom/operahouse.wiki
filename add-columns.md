@@ -50,13 +50,13 @@
 4. [code] = akan tampilkan seluruh isi document ACTIVE/RELEASED saja.
 ### RADIO
 * Untuk sebagai Radio Button: colType=34, radioNo>0
-* Untuk sebagai element di dalam radio button, radioNo sama dengan radio buttonnya, radioType>0 urutan berdasarkan nomornya
-* radioOptions= <radioOptions><radioOption id=”radioNo” fieldName=”fieldname” caption=”caption”> 
+* Untuk sebagai element di dalam radio button, radioNo sama dengan radio buttonnya, radioOrder>0 urutan berdasarkan nomornya
+* radioOptions=<radioOptions><radioOption id=”radioNo” fieldName=”fieldname” caption=”caption”> 
 * radioOptions=<id>,<code>,<caption>,<readonly>;<id>,<code>,<caption>,<readonly>;
 Readonly: default: 0
 Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1; 
 * Notes: viewRowType diganti menjadi RadioNo
-* Notes: viewRowTypeOrder diganti menjadi RadioOrder harus sama dengan id di radioOptions 
+* Notes: viewRowTypeOrder/radioType diganti menjadi RadioOrder harus sama dengan id di radioOptions 
 ### DATE
 * Untuk sebagai Date: colType=41
 * Untuk sebagai Time: colType=42
