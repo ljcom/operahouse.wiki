@@ -63,6 +63,10 @@ moduleid DESC, moduleName
 * detail – Detail Info
 * inline: Inline Edit di browse
 * cascade: Detail Module PERTAMA akan ditampilkan (Read Only) (proposal)
+
+### BROWSEROWS
+* Default nb rows per: default 10
+
 ### OLDPRIMARY
 * Old Primary key dari versi 3.0 
 * Berfungsi untuk membantu sp custom agar bisa ter save.
