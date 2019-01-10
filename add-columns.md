@@ -22,6 +22,8 @@
 * colType=14
 ### URL ADDRESS
 * Untuk Sebagai Alamat URL: colType=15 
+### HIDDEN
+* colType=19
 
 ### CHECKBOX
 * Untuk Sebagai Checkbox: colType=31
