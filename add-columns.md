@@ -22,7 +22,7 @@
 * colType=14
 ### URL ADDRESS
 * Untuk Sebagai Alamat URL: colType=15 
-### HIDDEN
+### HIDDENBOX
 * colType=19
 
 ### CHECKBOX
