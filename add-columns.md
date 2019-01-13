@@ -6,7 +6,7 @@
 * Untuk boleh diedit di form: isEditable=1, 2, 3, 4. (1: requestor only, 2: new only, 3: requestor and approver only, 4: requestor/approval/viewer). Khusus value 2 di table anak, digunakan untuk kondisi baru dari table anak itu sendiri, bukan parent table. Untuk value lain, selalu mengacu pada status document utama.
 * Untuk menandakan harus di isi (mandatory)=isNullable=0
 * Urutan Tampilan di form: pageNo, sectionNo, columnNo, rowNo, fieldNo
-* PrimaryCol menunjukkan fungsi khusus field tertentu. 1: PrimaryKey, 2: docDate, 3: docNo, 4: docRefNo, 5: ID, 6: Description
+* PrimaryCol menunjukkan fungsi khusus field tertentu. 1: PrimaryKey, 2: docDate, 3: docNo, 4: docRefNo, 5: ID, 6: Description. Semua tergantung pada themes
 * ColAlign berfungsi sebagai text alignment. 0=left, 1=center, 2=right
 * ColDigit adalah jumlah digit yang tampil untuk data numeric. Contoh 1=0.0, 2=0.00, 4=0.0000
 * RowTitle: Menampilkan judul di setiap section, data yang diambil adalah yang mempunyai urutan lebih atas.
