@@ -11,7 +11,7 @@ You can create your custom stored procedure before/following the event like savi
 ## doc.[code]_save preview
 * format: @hostGUID uniqueidentifier, @GUID uniqueidentifier, @parentKey uniqueidentifier, [all editable fields], @preview int
 * Fields: should be optional. Example: @itemName nvarchar(max)=null
-* @preview should bigger than 0. For @preview=1, will be used one after display completed. @preview>1, will be used in selected fields.
+* @preview should bigger than 0. For @preview=1, will be used one after display completed. @preview>1, will be used in selected fields. You need to add at infomation in column about preview number
 * Result: result should be generated in xml format without bracket `<message>`. Example:
 `  <ContentDate>1/1/2000</ContentDate>`
 `  <ContentUpload display="hide" />`
