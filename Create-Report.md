@@ -2,6 +2,7 @@
 * Report dapat dibuat dengan settingmode=5
 * Themepage pilih untuk keperluan report
 * Module group diarahkan sesuai kebutuhan
+* Jika module ini merupakan anak dari module lainnya, maka document akan tampil sebagai dokumen print
 * STATEID: akan menampilkan print document sesuai dengan statenya saja. Contoh: '400','500' (harus menggunakan tanda petik satu)
 ## SETTING MODLCOLM
 * Column dibuat untuk parameter report
