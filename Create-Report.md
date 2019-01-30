@@ -2,6 +2,7 @@
 * Report dapat dibuat dengan settingmode=5
 * Themepage pilih untuk keperluan report
 * Module group diarahkan sesuai kebutuhan
+* STATEID: akan menampilkan print document sesuai dengan statenya saja. Contoh: '400','500' (harus menggunakan tanda petik satu)
 ## SETTING MODLCOLM
 * Column dibuat untuk parameter report
 * Nama Colkey sesuai dengan format yang ditentukan
