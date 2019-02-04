@@ -65,6 +65,8 @@ Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1
 * Untuk sebagai Date Time: colType=43
 ### MEDIA
 * Untuk sebagai Media Attachment: colType=51
+* Untuk sebagai Map Get Current Location: colType=56
+* Untuk sebagai Map Set Current Location: colType=57
 ### DASHBOARD
 * Lihat section Dashboard
 ### LAYOUT
