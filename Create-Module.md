@@ -95,6 +95,8 @@ Untuk Report setting yang harus dibuat adalah:
 * Pembuatan Partition dilakukan secara manual dengan menggunakan `exec gen.createpartition [code]`
 * Scheduling dilakukan manual dengan menjalankan `exec gen.switchpartition`
 
+##All Transactions
+* excludeStatistics: table tersebut tidak perlu ditampilkan statisticsnya
 
 ## Table Relationship Settings
 
