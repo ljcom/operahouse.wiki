@@ -35,6 +35,11 @@
 ### INDEX
 * Index_<something>
 * Unique_<something>
+### JS
+* js_<something>. 
+* Available: function js_savebefore(d) {/*run something*/ return true or false}; function js_saveafter(d) {/*run something*/};
+* Soon: function js_savepreview(d) {/*run something*/ return true or false}; function js_executebefore(d) {/*run something*/ return true or false}; function js_executeafter(d) {/*run something*/}; function js_forcebefore(d) {/*run something*/ return true or false}; function js_forceafter(d) {/*run something*/}; function js_deletebefore(d) {/*run something*/ return true or false};
+
 ### DOCUMENT NUMBERING
 * Isi di InfoKey: DocNo, DocRefNo atau DocId
 * Pastikan di column sudah diset PrimaryCol untuk 3, 4 atau 5
