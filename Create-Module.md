@@ -81,7 +81,7 @@ moduleid DESC, moduleName
 * Value = 0 atau kosong, Module akan tampil di menu dan dapat digunakan
 * Value = 1, Module tidak akan tampil di menu dan tidak dapat digunakan
 
-### DATAFILTER 
+### DATAFILTER (sebelumnya ShowOneDataOnly)
 * Selfcreation: hanya buatan orang tersebut yang akan tampil
 * SingleTransaction: hanya satu transaksi draft yang diperbolehkan dibuat, jika belum ada akan ditambahkan, jika sudah ada akan masuk ke transaksi tersebut
 * Profile: yang tampil hanya sesuai data user yang login (module user dan docguid)
