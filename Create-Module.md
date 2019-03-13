@@ -81,6 +81,12 @@ moduleid DESC, moduleName
 * Value = 0 atau kosong, Module akan tampil di menu dan dapat digunakan
 * Value = 1, Module tidak akan tampil di menu dan tidak dapat digunakan
 
+### DATAFILTER 
+* Selfcreation: hanya buatan orang tersebut yang akan tampil
+* SingleTransaction: hanya satu transaksi draft yang diperbolehkan dibuat, jika belum ada akan ditambahkan, jika sudah ada akan masuk ke transaksi tersebut
+* Profile: yang tampil hanya sesuai data user yang login (module user dan docguid)
+* Account: hanya account yang terkait yang dapat tampil
+
 ### REPORT
 Untuk Report setting yang harus dibuat adalah:
 * Allow PDF = 1 (jika mau ada button untuk tampilkan PDF)
