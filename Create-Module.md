@@ -68,6 +68,7 @@ moduleid DESC, moduleName
 * detail – Detail Info
 * inline: Inline Edit di browse
 * cascade: Detail Module PERTAMA akan ditampilkan (Read Only) (proposal)
+* tergantung pada themepagenya. format: [page]_child[browsemode]
 
 ### BROWSEROWS
 * Default nb rows per: default 10
