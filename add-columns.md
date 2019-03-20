@@ -63,6 +63,9 @@ Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1
 * Untuk sebagai Date: colType=41
 * Untuk sebagai Time: colType=42
 * Untuk sebagai Date Time: colType=43
+* Untuk sebagai Month Year Only: colType=44 (mm/01/yyyy)
+* Untuk sebagai Year Only: colType=45 (01/01/yyyy)
+
 ### MEDIA
 * Untuk sebagai Media Attachment: colType=51
 * Untuk sebagai Media Image Profile: colType=52
