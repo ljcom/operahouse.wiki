@@ -2,7 +2,7 @@
 
 ## Column Info Settings
 * Untuk dapat diakses di browse: isBrowsable=1 
-* Untuk dapat diakses di form: isViewable=1, 2, 3, 4, 6, 7, 8 (1: and and requestor only, 2: new only, 3: requestor and approver only, 4: requestor/approval/viewer, 6: hanya requestor, 7, hanya approver, 8 hanya viewer). Khusus value 2 di table anak, digunakan untuk kondisi baru dari table anak itu sendiri, bukan parent table. Untuk value lain, selalu mengacu pada status document utama.
+* Untuk dapat diakses di form: isViewable=1, 2, 3, 4, 6, 7, 8 (1: new and requestor only, 2: new only, 3: requestor and approver only, 4: requestor/approval/viewer, 6: hanya requestor, 7, hanya approver, 8 hanya viewer). Khusus value 2 di table anak, digunakan untuk kondisi baru dari table anak itu sendiri, bukan parent table. Untuk value lain, selalu mengacu pada status document utama.
 * Untuk boleh diedit di form: isEditable=1, 2, 3, 4, 6, 7, 8. Penjelasan sama dengan di isViewable.
 * Untuk menandakan harus di isi (mandatory)=isNullable=0
 * Urutan Tampilan di form: pageNo, sectionNo, columnNo, rowNo, fieldNo
