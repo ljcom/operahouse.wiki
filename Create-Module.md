@@ -25,6 +25,7 @@
 * icon: fa-{icon}
 * updateOnly, value:1 = icon akan men-overwrite button default yang ada. 
 * NOTE! Jika menggunakan icon yang sama dengan default button, maka default button akan di-overwrite dengan button custom.
+* location: browse:10, browse-summary:11, header form:20. Example: location: {10,11,20}
 
 ### SCRIPT
 * Script_<event>: script procedure seperti save_update_before, save_update_after, save_custom, delete_before
