@@ -1,5 +1,5 @@
 # Format: 
-* url format: (url)/http://springroll/raifitbdg/ophcore/api/default.aspx?mode=(mode)&code=(code)&guid=(guid)&hostguid=(hostguid)
+* url format: (url)/ophcore/api/default.aspx?mode=(mode)&code=(code)&guid=(guid)&hostguid=(hostguid)
 
 
 # Mode List:
