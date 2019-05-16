@@ -28,6 +28,9 @@ MIGRATION AND CUSTOMIZATION
 
 ### API
 * [Theme API](./theme-API)
+* [Download API](./download-API)
+* [Report API](./report-API)
+* [Autosuggest API](./autosuggest-API)
 * [Sync API](./sync-API)
 
 ### PACKAGE DEVELOPMENT
