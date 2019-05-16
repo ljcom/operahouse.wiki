@@ -83,6 +83,11 @@ Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1
 * Maka di Browse akan tampil combo untuk menfilter pilihan.
 * Hanya untuk colType=32
 
+### FORMULA
+* membuat column automatic menghitung dari perhitungan column lain. 
+* CONTOH: (qty*price), 
+* dapat juga berupa subquery (select sum(amount) from doc.taCASHISKU x where x.parentdocguid=tacashisku.docguid)
+
 ### isParentKey
 * Sudah tidak dipakai!
 * Silahkan lihat childKey dan parentKey di modlinfo
