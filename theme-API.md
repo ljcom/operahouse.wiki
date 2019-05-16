@@ -1,5 +1,6 @@
 # Format: 
-(url)/http://springroll/raifitbdg/ophcore/api/default.aspx?mode=(mode)&code=(code)&guid=(guid)&hostguid=(hostguid)
+* url format: (url)/http://springroll/raifitbdg/ophcore/api/default.aspx?mode=(mode)&code=(code)&guid=(guid)&hostguid=(hostguid)
+
 
 # Mode List:
 ## signin:
@@ -36,14 +37,16 @@ Example:
 ### Parameter: None
 
 ## save and Preview:
-### Explanation: save will send data to server and store in database. Preview will send data to server BUT not store, only send back some information to instruct the browser show or hide some fields.
+### Explanation: 
+* save will send data to server and store in database. Preview will send data to server BUT not store, only send back some information to instruct the browser show or hide some fields.
 
 ### Parameter: 
 * (form) all forms fields
 * flag = 0 (save), 1, 2, 3, ...
 
 ## function:
-### Explanation: Include in function: delete (temporary delete), restore (restore delete), wipe (permanent delete), execute, force (reject or close), reopen (cancel close), custom (name it as you want)
+### Explanation: 
+* Include in function: delete (temporary delete), restore (restore delete), wipe (permanent delete), execute, force (reject or close), reopen (cancel close), custom (name it as you want)
 
 ### Parameter:
 * cfunction: name of function: delete, execute, force, ...
