@@ -3,7 +3,7 @@
 
 ## Parameter:
 * wf1value: value of where field 1
-* wf2value: value of where field 1
+* wf2value: value of where field 2
 * nbRow: default: 20
 * search/q: search text
 * defaultValue: ??
