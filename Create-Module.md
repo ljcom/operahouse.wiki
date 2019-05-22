@@ -90,16 +90,11 @@ moduleid DESC, moduleName
 * Account: hanya account yang terkait yang dapat tampil
 
 ### REPORT
-Untuk Report setting yang harus dibuat adalah:
-* Allow PDF = 1 (jika mau ada button untuk tampilkan PDF)
-* Allow XLS = 1 (jika mau ada button untuk tampilkan XLS)
-* Allow CSV = 1 (jika mau ada button untuk tampilkan CSV) (proposal)
-* QueryTypeFlag = (hapus) 
-* ReportName = <nama DPLX, tanpa extension>
-* XLSTitleName = <nama xls>.xls
-* QuerySQL = <nama sp> Jika menggunakan custom script, silahkan ikuti petunjuk SETTING MODLINFO bagian SCRIPT.
-* DPLX File: pastikan semua sp yang dibuat ada di dalam sp custom di dalam MODLINFO
-* DPLX_<variable>: berisi xml dari DPLX. Engine akan meload isi field ini secara langsung tanpa harus meload dari file. (proposal)
+Untuk Report setting silahkan lihat lebih detail di [sini](https://github.com/ljcom/operahouse/wiki/create-report).
+
+### EXPORT/IMPORT
+Untuk Export/import setting silahkan lihat lebih detail di [sini](https://github.com/ljcom/operahouse/wiki/create-import-export).
+
 ### PARTITION
 * Partition digunakan khususnya untuk data yang besar dalam satu table sehingga data yang besar dapat terbagi dan lebih ringan. Dapat digunakan untuk melakukan archieving ataupun pembagian category sesuai disain yang dibutuhkan.  
 * infokey: partition_<code>
