@@ -106,6 +106,9 @@ Untuk Export/import setting silahkan lihat lebih detail di [sini](https://github
 ##All Transactions
 * excludeStatistics: table tersebut tidak perlu ditampilkan statisticsnya
 
+### allowShowSummaryColumn (1/0)
+* 1 untuk memunculkan Summary pada browse.
+* 0 untuk tidak memunculkan Summary pada browse.
 ## Table Relationship Settings
 
 ## Module Status Settings
