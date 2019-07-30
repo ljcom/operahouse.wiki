@@ -21,7 +21,7 @@
 * Level Password yang diharapkan (0-100)
 ### SecretGoogleCaptcha (proposal)
 * Secret yang diperlukan untuk mengakses Google Captcha
-### SecretGoogleMap (proposal)
+### SecretGoogleMap 
 * Secret yang diperlukan untuk mengakses Google Map
 ### ceTE Secret (proposal)
 * Secret yang diperlukan untuk mengakses ceTe Dynamic PDF
@@ -31,3 +31,5 @@
 * Public Key
 ### A
 * Public Address
+### fwdAddress
+* use for forwarding to another url
