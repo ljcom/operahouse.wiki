@@ -3,7 +3,7 @@
 * [Download](./download)
 * [Install](./install)
 * * [Requirement](./requirement)
-* * * [GIT](./git)
+** [GIT](./git)
 * * * [Notepad ++](./npp)
 * * * [SQL Server/Express](./sql-server-express)
 * * * [IIS/Express](./iis-express)
