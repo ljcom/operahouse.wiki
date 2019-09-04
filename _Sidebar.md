@@ -49,3 +49,13 @@
 ### PACKAGE DEVELOPMENT
 * [Create Your Own Package](./create-your-own-package)
 * [Create Theme](./create-theme)
+
+### RESOURCES
+* [Themes](./themes)
+  * [themesONE](./themes-one)
+  * [themesTWO](./themes-two)
+  * [themesFOUR](./themes-four)
+  * [themesSIX](./themes-six)
+* [Backstage](./backstage)
+* [Technical Videos](./technical-videos)
+* [FAQ](./faq)
