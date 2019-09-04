@@ -2,9 +2,9 @@
 ### GETTING START
 * [Create Account](./create-account)
 * [Choose Your Package](./choose-your-package)
-* [Account Setting](./account-setting)
 
 ### ACCOUNT CONFIGURATION
+* [Account Setting](./account-setting)
 * [Add User](./add-user)
 * [Choose Your Theme](./choose-your-theme)
 * [Setting Mail](./setting-mail)
