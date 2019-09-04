@@ -27,6 +27,9 @@
 ### HIDDENBOX
 * colType=19
 
+### RESERVED
+* ColType=20
+
 ### CHECKBOX
 * Untuk Sebagai Checkbox: colType=31
 ### AUTOSUGGEST
