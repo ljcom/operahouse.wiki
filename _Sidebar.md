@@ -2,8 +2,11 @@
 ### GETTING START
 * [Download](./download)
 * [Install](./install)
-* * [Requirement](./requiremenet)
-* * * *[ABCD](./abcd)
+* * [Requirement](./requirement)
+* * * [GIT](./git)
+* * * [Notepad ++](./npp)
+* * * [SQL Server/Express](./sql-server-express)
+* * * [IIS/Express](./iis-express)
 * [Create Account](./create-account)
 * [Choose Your Package](./choose-your-package)
 
