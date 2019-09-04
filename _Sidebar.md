@@ -7,8 +7,14 @@
 * * * [Notepad ++](./npp)
 * * * [SQL Server/Express](./sql-server-express)
 * * * [IIS/Express](./iis-express)
-* [Create Account](./create-account)
-* [Choose Your Package](./choose-your-package)
+* [Register IIS](./register-iis)
+* [Test Drive](./test-drive)
+* [Write The First App](./write-the-first-app)
+* * [MODL](./modl)
+* * [NEW](./new)
+* * [Create Master Customer](./create-master-customer)
+* * * [Module Column](./module-column)
+* * * [Module Info](./module-info)
 
 ### ACCOUNT CONFIGURATION
 * [Account Setting](./account-setting)
