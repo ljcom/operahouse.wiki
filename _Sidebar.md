@@ -10,17 +10,17 @@
 * [Setting Mail](./setting-mail)
 * [Setting Menu](./setting-menu)
 
-MODULE CONFIGURATION
+### MODULE CONFIGURATION
 * [Create Module](./create-module)
 * [Add Columns](./add-columns)
 * [Add Workflow](./add-workflow)
 * [Add Notification](./add-notification)
 
-REPORT CONFIGURATION 
+### REPORT CONFIGURATION 
 * [Create Report](./create-report)
 * [Create Import/Export](./create-import-export)
 
-MIGRATION AND CUSTOMIZATION
+### MIGRATION AND CUSTOMIZATION
 * [Structure Copy and Data Migration](./structure-copy-and-data-migration)
 * [Create Widget](./create-widget)
 * [Add Scripting](./add-scripting)
