@@ -19,9 +19,9 @@
 * Daftar alamat website yang tidak memerlukan Google Captcha
 ### PasswordLevel (proposal)
 * Level Password yang diharapkan (0-100)
-### SecretGoogleCaptcha (proposal)
+### recaptchakey 
 * Secret yang diperlukan untuk mengakses Google Captcha
-### SecretGoogleMap 
+### gpskey 
 * Secret yang diperlukan untuk mengakses Google Map
 ### ceTE Secret (proposal)
 * Secret yang diperlukan untuk mengakses ceTe Dynamic PDF
