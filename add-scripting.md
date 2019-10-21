@@ -23,7 +23,8 @@ You can create your custom stored procedure before/following the event like savi
 ## doc.[code]_execute_before
 * format: 
 ## doc.[code]_execute_after
-* format: 
+* format: @hostGUID uniqueidentifier, @GUID uniqueidentifier, @reload bit=0 output
+* @reload can be used to refresh the list after multiple insert or deleting certain list. 
 ## doc.[code]_force_before
 * format: 
 ## doc.[code]_force_after
