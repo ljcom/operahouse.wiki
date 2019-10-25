@@ -11,6 +11,10 @@
 ### FA
 * Icon for module. Example: fa-truck
 
+### PAGE AND SECTION (only for children and decendents)
+* PageNo = set which tab you want the child located
+* SectionNo = set which section you want the child located
+
 ### CAPABILITY
 * Allow<event>: Capability module melakukan kegiatan tertentu seperti: Access, Add, Edit, Delete. 
 * Value untuk transaksi: 1 (requestor only), 3 (requestor dan approver), 4 (requestor, approver dan viewer)
