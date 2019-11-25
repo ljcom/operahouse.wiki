@@ -18,6 +18,7 @@
 ### CAPABILITY
 * Allow<event>: Capability module melakukan kegiatan tertentu seperti: Access, Add, Edit, Delete. 
 * Value untuk transaksi: 1 (requestor only), 3 (requestor dan approver), 4 (requestor, approver dan viewer)
+* showDocInfo=1: show form sidebar, =0: show menu
 
 ### BUTTONS
 * JSON Format: [{url:value1, caption:value2, icon:value3, ...}, {}]
