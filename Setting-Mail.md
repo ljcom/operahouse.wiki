@@ -6,6 +6,11 @@
 * Masuk ke dalam module, pilih bagian mail
 * Buat baru, isi action yang terkait, pilih status yang terkait, buat Template Emailnya.
 
+# Mail Before
+* sebelum mengirimkan email, dapat dijalankan sp_mail_before
+* parameter: @hostGUID, @GUID, iscancel
+* result: table infokey dan infovalue
+
 # Custom Mail
 * Buat Mail Action dengan action = 'EMAIL'
 * Untuk sp_custom, tambahkan script: exec gen.mail_creator @hostGUID, @code, @GUID, @action
