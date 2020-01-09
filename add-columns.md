@@ -27,8 +27,9 @@
 ### HIDDENBOX
 * colType=19
 
-### RESERVED
-* ColType=20
+### NON FIELD
+* ColType=20: Label
+* ColType=21: Button
 
 ### CHECKBOX
 * Untuk Sebagai Checkbox: colType=31
