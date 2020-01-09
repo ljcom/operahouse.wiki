@@ -28,8 +28,8 @@
 * colType=19
 
 ### NON FIELD
-* ColType=20: Label
-* ColType=21: Button
+* ColType=20: Label. Attribute: html (text), class (color)
+* ColType=21: Button. Attribute: fa (icon), class (color), js (onclick), preview (run preview), script
 
 ### CHECKBOX
 * Untuk Sebagai Checkbox: colType=31
