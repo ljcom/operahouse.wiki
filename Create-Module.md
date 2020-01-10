@@ -28,6 +28,7 @@
 * caption: caption and text tip
 * state: this button appear only in selected state. Leave it blank for all states. Example: '400,500'
 * icon: fa-{icon}
+* class: btn-primary, btn-warning, ...
 * updateOnly, value:1 = icon akan men-overwrite button default yang ada. 
 * NOTE! Jika menggunakan icon yang sama dengan default button, maka default button akan di-overwrite dengan button custom.
 * location: browse:10, browse-summary:11, header form:20. Example: location: {10,11,20}
