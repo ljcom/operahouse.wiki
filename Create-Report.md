@@ -13,7 +13,7 @@
 * Title akan dipakai untuk label caption
 
 ## SETTING MODLCOLMINFO
-* Isviewable=1
+* Isviewable=1 dan isbrowsable=1
 * Coltype sama dengan sengan setting lainnya
 
 ## SETTING MODLINFO
@@ -23,7 +23,7 @@
 1. allowPDF=1 jika mau dipakai untuk menampilkan PDF
 2. ReportName diisi dengan nama DPLX (tanpa extension .dplx)
 3. DPLX_<variable>: berisi xml dari DPLX. Engine akan meload isi field ini secara langsung tanpa harus meload dari file. (proposal)
-4. QuerySQL_<nomor> = <nama sp>. Dipakai sesuai isi di dalam file DPLX. Jika menggunakan custom script, silahkan ikuti petunjuk SETTING MODLINFO bagian SCRIPT.
+4. QuerySQL_<nomor> = doc.<nama sp>. Dipakai sesuai isi di dalam file DPLX. Jika menggunakan custom script, silahkan ikuti petunjuk SETTING MODLINFO bagian SCRIPT.
 
 
 * XLS
@@ -38,12 +38,12 @@
 * CSV (proposal)
  
 * Scripting
-1. QuerySQL_<namaQuerySQL> diisi dengan stored procedure yang akan menghasilkan report
+1. QuerySQL_<namaQuerySQL> diisi dengan stored procedure yang akan menghasilkan report, jangan lupa pakai doc.
 2. Script_<namaQuerySQL> dipakai untuk membuat sp querySQL
 
 Contoh: 
 Nama Report: yoRPT1, 
-QuerySQL yoRPT1_header. 
+QuerySQL doc.yoRPT1_header. 
 Script dibuat dengan nama script_header
 
 ## SETTING MENU
