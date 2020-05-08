@@ -11,6 +11,7 @@
 * ColType sembarang
 * Collength sembarang
 * Title akan dipakai untuk label caption
+* khusus document di dalam transaksi harus menggunakan parameter GUID uniqueidentifier (akan mengambil cid)
 
 ## SETTING MODLCOLMINFO
 * Isviewable=1 dan isbrowsable=1
