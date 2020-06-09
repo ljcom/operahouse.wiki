@@ -23,7 +23,7 @@
 * Secret yang diperlukan untuk mengakses Google Captcha
 ### gpskey 
 * Secret yang diperlukan untuk mengakses Google Map
-### gsigninkey 
+### gsigninclientid 
 * Secret yang diperlukan untuk mengakses Google Sign in
 ### ceTE Secret (proposal)
 * Secret yang diperlukan untuk mengakses ceTe Dynamic PDF
