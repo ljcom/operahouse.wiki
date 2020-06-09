@@ -35,3 +35,5 @@
 * Public Address
 ### fwdAddress
 * use for forwarding to another url
+### debugMode
+* debugMode=1, email not send to anywhere. debugMode=0, email send to destination.
