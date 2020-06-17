@@ -48,6 +48,7 @@
 6. Script(script)=akan jalankan script dengan yang ada di dalam kurung (proposal)
 * ComboWhereField1 dan ComboWhereField2 berfungsi untuk menfilter query dengan kondisi tertentu Dengan bentuk kombinasi AND
 * ComboWhereField1Mandatory=0 dan ComboWhereField1Mandatory=0 akan membuat kondisi bersifat optional jika NULL atau kosong
+* comboFieldSearch dipakai untuk pencarian tapi tidak tampil di list combo
 ### TOKENBOX
 * Untuk sebagai Token Box (table): colType=33, ComboTable=nama table, ComboFieldKey=primaryKey Field, ComboFieldId=field Id, ComboFieldName=field name
 * Untuk sebagai Autosuggest Box (Document): colType=33, ComboTable=doc(nama doc), ComboFieldKey=primaryKey Field (jika kosong ambil dari docGUID), ComboFieldId=field Id, ComboFieldName=field name
