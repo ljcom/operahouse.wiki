@@ -75,7 +75,7 @@ Contoh: 1,1,General;2;2,Closing;3,3,Automatic,1
 
 ### MEDIA
 * Untuk sebagai Media Attachment: colType=51
-* Untuk sebagai Media Image Profile: colType=52
+* Untuk sebagai Media Image Profile: colType=52. Pastikan pageno=10, sectionNo=1, colNo=1, rowNo=1 (tidak boleh ada yang sama)
 * Untuk sebagai Media Image: colType=53 (saat view bukan browse)
 * Untuk sebagai Signature Vector: colType=54
 * Untuk sebagai Map Get Current Location: colType=56. Result dalam bentuk JSON: lat dan lng
