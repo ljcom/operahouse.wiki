@@ -20,10 +20,12 @@
 ### TEXT EDITOR
 * colType=13 
 * EditorSkin: default=(blank)='CKEditor'
+* In browse: browseWidth: xxx px (200px as default)
 ### TEXT AREA
 * colType=14
 ### URL ADDRESS
 * Untuk Sebagai Alamat URL: colType=15 
+* In browse: browseWidth: xxx px (200px as default)
 ### HIDDENBOX
 * colType=19
 
