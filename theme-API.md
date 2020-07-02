@@ -1,6 +1,6 @@
 # Format: 
-* url format: (url)/ophcore/api/default.aspx?mode=(mode)&code=(code)&guid=(guid)&hostguid=(hostguid)
-
+* url format: (url)/ophcore/api/default.aspx?mode=(mode)&code=(code)[&guid=(guid)][&no=(no)][&refno=(refno)][&id=(id)][&hostguid=(hostguid)]
+* no, refno, id is set in primarycol. 
 
 # Mode List:
 ## signin:
