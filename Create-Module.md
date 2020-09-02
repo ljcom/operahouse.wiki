@@ -92,7 +92,7 @@ moduleid DESC, moduleName
 ### DATAFILTER (sebelumnya ShowOneDataOnly)
 * Selfcreation: hanya buatan orang tersebut yang akan tampil
 * SingleTransaction: hanya satu transaksi draft yang diperbolehkan dibuat, jika belum ada akan ditambahkan, jika sudah ada akan masuk ke transaksi tersebut
-* Profile: yang tampil hanya sesuai data user yang login (module user dan docguid)
+* Profile: yang tampil hanya sesuai data user yang login (moduleguid, userguid dan docguid)
 * Account: hanya account yang terkait yang dapat tampil
 
 ### REPORT
