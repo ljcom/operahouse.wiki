@@ -36,12 +36,16 @@
 ### SCRIPT
 * Script_<event>: script procedure seperti save_update_before, save_update_after, save_custom, delete_before
 * Script: script untuk membuat module menjadi procedure (type 8) 
+
 ### VIEW
 * View_<code>: script untuk membuat view yang related dengan module terkait.
 * View: script untuk membuat module menjadi view (type: 1, 3, 4, 7)
+
 ### INDEX
 * Index_<something>
 * Unique_<something>
+* format: column=[column list];filter[filter conditions]. Example: column=journaldate,journalno;filter=status>=400
+
 ### JS
 * js_<something>. 
 * Available: function js_savebefore(d) {/*run something*/ return true or false}; function js_saveafter(d) {/*run something*/};
@@ -62,15 +66,18 @@
 1. WA{yy}{m}{nnnn}  WA17H0001
 2. WA/{yy}/{ccccc} WA/17/00001
 3. WA.{yy}{m}{d}-{xxx}  WA.17HN-001
+
 ### CHILDKEY dan PARENTKEY
 * ChildKey diisi dengan nama Colkey yang diinginkan. Jika tidak diisi, maka akan diambil dengan parentDocGUID
 * ParentKey diisi dengan Colkey parent table yang diinginkan. Jika tidak diisi, maka akan diambil dengan docGUID
+
 ### ORDERFIELD
 * Fungsi mengurutkan list di browse. Jika tidak diisi maka browse list akan diurutkan berdasarkan updatedDate DESC
 * Infokey: orderField
 * infovalue isi nama colkey. Jika lebih dari satu gunakan , jika mau descending gunakan DESC
 * Contoh:
 moduleid DESC, moduleName
+
 ### BROWSEMODE
 * detail – Detail Info
 * inline: Inline Edit di browse
