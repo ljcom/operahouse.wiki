@@ -31,12 +31,13 @@
 1. allowXLS=1 jika mau dipakai untuk menampilkan XLS
 2. XLSTitleName diisi dengan nama report yang dihasilkan
 3. QuerySQL_<nomor> = <nama sp>. Dipakai sesuai urutan tab. Jika menggunakan custom script, silahkan ikuti petunjuk SETTING MODLINFO bagian SCRIPT.
-4. PreloadXLS diisi jika ada template xls yang akan dipergunakan (proposal)
+4. Template mode: allowXLS=2, XLSTemplate ditambahkan nama xls sebagai template. Letakan file tersebut di folder report
 5. Sheet_<namaQuerySQL> diisi lokasi dari QuerySQL_<namaQuerySQL> (proposal)
 6. Cell_<namaQuerySQL> diisi starting lokasi dari QuerySQL_<namaQuerySQL> (proposal)
 7. PivotName diisi dengan nama pivot(table/chart) yang sudah ada. Gunanya untuk merefresh pivot setelah data di populate (proposal)
 
-* CSV (proposal)
+* CSV
+1. Set reportname dengan .txt, misal report1.txt
  
 * Scripting
 1. QuerySQL_<namaQuerySQL> diisi dengan stored procedure yang akan menghasilkan report, jangan lupa pakai doc.
