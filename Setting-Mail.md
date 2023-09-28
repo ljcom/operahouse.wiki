@@ -21,4 +21,4 @@
 * MACT: DELETE, EXECUTE, FORCE, REOPEN, SAVE, WIPE, EMAIL
 * MLST: 0, Draft;100, On Approval;300, Rejected;400, Released;500, Force;999, Deleted
 * Token Status dapat lebih dari satu. Isi GUID nya.
-* Konten dapat dicustomize menggunakan field yang terkait disertai dengan tanda #. misalnya #customername#
+* Konten dapat dicustomize menggunakan field yang terkait disertai dengan tanda #. misalnya #customername#, #customerguid[1]#
