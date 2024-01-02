@@ -58,14 +58,18 @@
 1. Year: {yyyy}, {yy}
 2. Month: {mm} atau {m} (alfabet) ABC DEF GHI JKL
 3. Day: {dd} atau {d} (alfabet) ABCDEFGHIJKLMNOPQRSTUVWXYZabcde
-4. Annual Sequence Number: {ccccc}, {cccc}, {ccc} 
+4. Annual Sequence Number: {ccccc}, {cccc}, {ccc} (not yet applied)
 5. Monthly Sequence Number: {nnnnn}, {nnnn}, {nnn} 
-6. Daily Sequence Number: {xxxxx}, {xxxx}, {xxx} 
-7. Branch Code: server location: {b}, {bb}
+6. Daily Sequence Number: {xxxxx}, {xxxx}, {xxx} (not yet applied)
+7. Branch Code/No: {b}, {bb}: set branchcode in subaccount; {bn}: set branchno in subaccount
+8. Var: {v1}, use doctypefield in module info to locate the fieldname, then use doctypecode to map with this format id,val;id,val. example: 1,CNS;2,RCS
+
 * Contoh: 
 1. WA{yy}{m}{nnnn}  WA17H0001
 2. WA/{yy}/{ccccc} WA/17/00001
 3. WA.{yy}{m}{d}-{xxx}  WA.17HN-001
+4. WA{v1}{yy}{nnnn} WACNS240001 (see format 8)
+
 
 ### CHILDKEY dan PARENTKEY
 * ChildKey diisi dengan nama Colkey yang diinginkan. Jika tidak diisi, maka akan diambil dengan parentDocGUID
