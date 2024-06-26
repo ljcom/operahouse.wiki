@@ -12,11 +12,11 @@
 * ColTitle: Menampilkan judul di setiap column, data yang diambil adalah yang mempunyai urutan lebih atas.
 * sectionTitle: Menampilkan judul di setiap section
 * pageTitle: Menampilkan judul di setiap page
+* SuffixCaption menampilkan teks di bawah textbox
 
 ### TEXTBOX
 * Untuk Sebagai Textbox: colType=11
-* SuffixCaption menampilkan teks di bawah textbox
-* PrefixCaption menampilkan teks di atas textbox
+
 ### PASSWORD
 * Untuk Sebagai Password: colType=12, passwordChar=* (default)
 ### TEXT EDITOR
