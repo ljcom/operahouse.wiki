@@ -105,6 +105,7 @@ moduleid DESC, moduleName
 * SingleTransaction: hanya satu transaksi draft yang diperbolehkan dibuat, jika belum ada akan ditambahkan, jika sudah ada akan masuk ke transaksi tersebut
 * Profile: yang tampil hanya sesuai data user yang login (moduleguid, userguid dan docguid)
 * Account: hanya account yang terkait yang dapat tampil
+* NewOnly: hanya bisa submit, tidak bisa browse atau edit
 
 ### REPORT
 Untuk Report setting silahkan lihat lebih detail di [sini](https://github.com/ljcom/operahouse/wiki/create-report).
