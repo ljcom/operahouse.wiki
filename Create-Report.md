@@ -53,3 +53,13 @@ Script dibuat dengan nama script_header
 
 
 
+## PRODUCE FOR EMAIL
+* produce for email, you have to use dontdelete=1
+* untuk script sql lakukan seperti contoh sebagai berikut:
+
+	`declare @url nvarchar(max)='http://localhost/myeinvoice/OPHCore/api/msg_rptDialog.aspx?mode=pdf&code=yoinvoice&dontdelete=1'`
+	`declare @g uniqueidentifier, @query nvarchar(max)='hostguid='+cast(@hostguid as nvarchar(50))+'&cid='+cast(@guid as nvarchar(50))+'&requiredname=&requiredtblvalue=&output=1'`
+	`exec gen.gethttp @url, @g output, @method='post', @postString=@query`
+	`select * from http where httpguid=@g`
+
+
