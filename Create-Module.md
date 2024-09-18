@@ -40,6 +40,22 @@
 ### VIEW
 * View_<code>: script untuk membuat view yang related dengan module terkait.
 * View: script untuk membuat module menjadi view (type: 1, 3, 4, 7)
+* view_browse_attr: membuat style berbeda misalnya pemberian warna, bold, dan lainnya. Isi table terdiri dari docguid, fieldname, style
+
+Contoh:
+
+`select docguid, `
+		 `'NoMember'FieldName, `
+		`case when day(tgllahir)=day(getdate()) and month(tgllahir)=month(getdate())  then 'color:#FF00FF;' --when month(tgllahir)=month(getdate()) then 'color:#FF00FF;' else 'color:black;'`
+		`end  style`
+	`from doc.mocust`
+
+	`union`
+	
+	`select docguid,`
+	`'CustName' FieldName,`
+	`case when isnull(expireddate,0)<getdate() then 'color:red;' else 'color:black;'  end style`
+	`from doc.mocust`
 
 ### INDEX
 * Index_<something>
